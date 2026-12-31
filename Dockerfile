@@ -9,7 +9,7 @@ FROM debian:latest
 
 LABEL org.opencontainers.image.authors="hihouhou < hihouhou@hihouhou.com >"
 
-ENV ROCKETCHAT_VERSION=9.1.2
+ENV ROCKETCHAT_VERSION=9.1.3
 
 # Update & install packages for installing rocketchat
 RUN apt-get update && \
